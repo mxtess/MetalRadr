@@ -1933,6 +1933,11 @@
       "2020s",
       "gen z"
     ],
+    "sooshi mango": [
+      "pop",
+      "italian pop",
+      "world pop"
+    ],
     "soul asylum & ugly kid joe": [
       "alternative rock",
       "grunge",
@@ -2114,6 +2119,7 @@
     "https://afterpayarena.com.au/event/schools-specatcular",
     "https://afterpayarena.com.au/event/simple-minds",
     "https://afterpayarena.com.au/event/sombr",
+    "https://afterpayarena.com.au/event/sooshi-mango",
     "https://afterpayarena.com.au/event/sydney-kings-26-27-season",
     "https://afterpayarena.com.au/event/tame-impala",
     "https://afterpayarena.com.au/event/the-script",
@@ -2489,5 +2495,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-11-29"
+  "last_real_run_date": "2026-11-30"
 }
