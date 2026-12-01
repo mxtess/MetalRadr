@@ -162,6 +162,12 @@
         "https://www.arc.unsw.edu.au/roundhouse/events/bingo-loco-18and-11"
       ]
     },
+    "birdcage mardi pardi": {
+      "last_alerted": "2026-12-01",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/birdcage-mardi-pardi/"
+      ]
+    },
     "blacken festival fundraiser": {
       "last_alerted": "2026-08-18",
       "urls": [
@@ -172,6 +178,12 @@
       "last_alerted": "2026-08-29",
       "urls": [
         "https://www.metrotheatre.com.au/event/blue-whale-band/"
+      ]
+    },
+    "bob downe huge hits": {
+      "last_alerted": "2026-12-01",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/bob-downe-huge-hits/"
       ]
     },
     "bron lewis": {
@@ -328,6 +340,12 @@
       "last_alerted": "2026-09-14",
       "urls": [
         "https://afterpayarena.com.au/event/empire-of-the-sun"
+      ]
+    },
+    "en vogue": {
+      "last_alerted": "2026-12-01",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/en-vogue/"
       ]
     },
     "enmore comedy club 2026": {
@@ -1171,6 +1189,12 @@
       "urls": [
         "https://www.enmoretheatre.com.au/event/yeahmad-unhinged/"
       ]
+    },
+    "zakk wylde s black label society": {
+      "last_alerted": "2026-12-01",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/zakk-wyldes-black-label-society/"
+      ]
     }
   },
   "artist_genre_cache": {
@@ -1554,6 +1578,7 @@
       "happy trance",
       "german happy hardcore"
     ],
+    "hot wheels stunt show": [],
     "j cole": [
       "rap",
       "hip-hop",
@@ -2092,6 +2117,7 @@
     "https://afterpayarena.com.au/event/gracie-abrams",
     "https://afterpayarena.com.au/event/hans-zimmer",
     "https://afterpayarena.com.au/event/hilary-duff",
+    "https://afterpayarena.com.au/event/hot-wheels-stunt-show",
     "https://afterpayarena.com.au/event/j-cole",
     "https://afterpayarena.com.au/event/jason-derulo",
     "https://afterpayarena.com.au/event/joji",
@@ -2281,6 +2307,7 @@
     "https://www.destroyalllines.com/tours/thrown-2027",
     "https://www.destroyalllines.com/tours/tigers-jaw-2026",
     "https://www.destroyalllines.com/tours/to-the-grave-2026",
+    "https://www.destroyalllines.com/tours/tonight-alive",
     "https://www.destroyalllines.com/tours/touche-amore-2026",
     "https://www.destroyalllines.com/tours/train-2027",
     "https://www.destroyalllines.com/tours/two-door-cinema-club",
@@ -2309,6 +2336,7 @@
     "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
     "https://www.enmoretheatre.com.au/event/benjamin-clementine/",
     "https://www.enmoretheatre.com.au/event/bhad-bhabie/",
+    "https://www.enmoretheatre.com.au/event/bob-downe-huge-hits/",
     "https://www.enmoretheatre.com.au/event/bron-lewis/",
     "https://www.enmoretheatre.com.au/event/buena-vista-all-stars/",
     "https://www.enmoretheatre.com.au/event/che-durena/",
@@ -2319,6 +2347,7 @@
     "https://www.enmoretheatre.com.au/event/david-cross-fake-joy/",
     "https://www.enmoretheatre.com.au/event/del-amitri/",
     "https://www.enmoretheatre.com.au/event/echoes-of-pink-floyd/",
+    "https://www.enmoretheatre.com.au/event/en-vogue/",
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-4/",
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-5/",
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-6/",
@@ -2389,6 +2418,7 @@
     "https://www.enmoretheatre.com.au/event/waterparks-2/",
     "https://www.enmoretheatre.com.au/event/whos-bad-2/",
     "https://www.enmoretheatre.com.au/event/yeahmad-unhinged/",
+    "https://www.enmoretheatre.com.au/event/zakk-wyldes-black-label-society/",
     "https://www.metrotheatre.com.au/event/19-twenty/",
     "https://www.metrotheatre.com.au/event/aaradhna/",
     "https://www.metrotheatre.com.au/event/airline/",
@@ -2398,6 +2428,7 @@
     "https://www.metrotheatre.com.au/event/baby-lasagna/",
     "https://www.metrotheatre.com.au/event/bayker-blankenship/",
     "https://www.metrotheatre.com.au/event/big-ass/",
+    "https://www.metrotheatre.com.au/event/birdcage-mardi-pardi/",
     "https://www.metrotheatre.com.au/event/blacken-festival-fundraiser/",
     "https://www.metrotheatre.com.au/event/blue-whale-band/",
     "https://www.metrotheatre.com.au/event/budjerah-sings-donny-hathaway/",
@@ -2495,5 +2526,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-11-30"
+  "last_real_run_date": "2026-12-01"
 }
