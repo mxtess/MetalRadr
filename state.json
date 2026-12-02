@@ -351,7 +351,8 @@
     "enmore comedy club 2026": {
       "last_alerted": "2026-11-24",
       "urls": [
-        "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-7/"
+        "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-7/",
+        "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-8/"
       ]
     },
     "faster pussycat gilby clarke sunset strip oz rock tour": {
@@ -1034,6 +1035,12 @@
         "https://www.metrotheatre.com.au/event/tekno/"
       ]
     },
+    "the bear pack": {
+      "last_alerted": "2026-12-02",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/the-bear-pack-5/"
+      ]
+    },
     "the dandy warhols": {
       "last_alerted": "2026-08-20",
       "urls": [
@@ -1152,6 +1159,12 @@
       "last_alerted": "2026-08-14",
       "urls": [
         "https://www.metrotheatre.com.au/event/vlads/"
+      ]
+    },
+    "wankernomics hard stop the enmore theatre": {
+      "last_alerted": "2026-12-02",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/wankernomics-hard-stop-the-enmore-theatre/"
       ]
     },
     "waterparks": {
@@ -2207,6 +2220,7 @@
     "https://www.destroyalllines.com/tours/cane-hill",
     "https://www.destroyalllines.com/tours/carpenter-brut",
     "https://www.destroyalllines.com/tours/casey",
+    "https://www.destroyalllines.com/tours/celebrating-30-years",
     "https://www.destroyalllines.com/tours/chapterhouse-2027",
     "https://www.destroyalllines.com/tours/chiodos-2026",
     "https://www.destroyalllines.com/tours/citizen-2027",
@@ -2229,6 +2243,7 @@
     "https://www.destroyalllines.com/tours/from-ashes-to-new-2026",
     "https://www.destroyalllines.com/tours/future-static-2027",
     "https://www.destroyalllines.com/tours/geordie-kieffer",
+    "https://www.destroyalllines.com/tours/gettaround-2027",
     "https://www.destroyalllines.com/tours/go-west",
     "https://www.destroyalllines.com/tours/good-things-festival-2026",
     "https://www.destroyalllines.com/tours/good-things-festival-sideshows",
@@ -2352,6 +2367,7 @@
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-5/",
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-6/",
     "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-7/",
+    "https://www.enmoretheatre.com.au/event/enmore-comedy-club-2026-8/",
     "https://www.enmoretheatre.com.au/event/fin-taylor/",
     "https://www.enmoretheatre.com.au/event/frocking-hilarious-3/",
     "https://www.enmoretheatre.com.au/event/greentea-peng-2/",
@@ -2403,6 +2419,7 @@
     "https://www.enmoretheatre.com.au/event/sydney-comedy-festival-gala-the-enmore-theatre-2/",
     "https://www.enmoretheatre.com.au/event/sydney-wearable-arts-gala-2026/",
     "https://www.enmoretheatre.com.au/event/tash-sultana/",
+    "https://www.enmoretheatre.com.au/event/the-bear-pack-5/",
     "https://www.enmoretheatre.com.au/event/the-dandy-warhols-2/",
     "https://www.enmoretheatre.com.au/event/the-dollop-live-podcast/",
     "https://www.enmoretheatre.com.au/event/the-hayley-williams-show/",
@@ -2415,6 +2432,7 @@
     "https://www.enmoretheatre.com.au/event/vince-staples/",
     "https://www.enmoretheatre.com.au/event/viva-elvis-the-king-lives-chris-connor/",
     "https://www.enmoretheatre.com.au/event/viva-la-dirt-league-moved-to-factory-theatre/",
+    "https://www.enmoretheatre.com.au/event/wankernomics-hard-stop-the-enmore-theatre/",
     "https://www.enmoretheatre.com.au/event/waterparks-2/",
     "https://www.enmoretheatre.com.au/event/whos-bad-2/",
     "https://www.enmoretheatre.com.au/event/yeahmad-unhinged/",
@@ -2526,5 +2544,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-01"
+  "last_real_run_date": "2026-12-03"
 }
