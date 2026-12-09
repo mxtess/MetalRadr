@@ -108,6 +108,12 @@
         "https://www.metrotheatre.com.au/event/apollo-the-party-2027/"
       ]
     },
+    "arc presents sgt pepper s 60th anniversary": {
+      "last_alerted": "2026-12-09",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/arcpresents-sgt-peppers-60th-anniversary/"
+      ]
+    },
     "arthur hill": {
       "last_alerted": "2026-08-31",
       "urls": [
@@ -220,6 +226,12 @@
       "last_alerted": "2026-10-22",
       "urls": [
         "https://www.enmoretheatre.com.au/event/buena-vista-all-stars/"
+      ]
+    },
+    "caamp": {
+      "last_alerted": "2026-12-09",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/caamp/"
       ]
     },
     "carlo ritchie no icebergs round here mate": {
@@ -864,6 +876,12 @@
       "last_alerted": "2026-12-04",
       "urls": [
         "https://www.enmoretheatre.com.au/event/nina-oyama-spf/"
+      ]
+    },
+    "nish kumar angry humour from a really nice guy": {
+      "last_alerted": "2026-12-09",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/nish-kumar-angry-humour-from-a-really-nice-guy-2/"
       ]
     },
     "northlane": {
@@ -2399,6 +2417,7 @@
     "https://www.destroyalllines.com/tours/citizen-2027",
     "https://www.destroyalllines.com/tours/converge",
     "https://www.destroyalllines.com/tours/countess-luann",
+    "https://www.destroyalllines.com/tours/dadi-freyr",
     "https://www.destroyalllines.com/tours/dance-gavin-dance-2026",
     "https://www.destroyalllines.com/tours/daya-2026",
     "https://www.destroyalllines.com/tours/dayseeker-2027",
@@ -2523,6 +2542,7 @@
     "https://www.enmoretheatre.com.au/event/andrew-barnett-its-a-lot-2/",
     "https://www.enmoretheatre.com.au/event/angine-de-poitrine/",
     "https://www.enmoretheatre.com.au/event/annandale-public-2026/",
+    "https://www.enmoretheatre.com.au/event/arcpresents-sgt-peppers-60th-anniversary/",
     "https://www.enmoretheatre.com.au/event/arthur-hill/",
     "https://www.enmoretheatre.com.au/event/bachman-turner-overdrive/",
     "https://www.enmoretheatre.com.au/event/ben-knight-the-enmore-theatre/",
@@ -2532,6 +2552,7 @@
     "https://www.enmoretheatre.com.au/event/bron-lewis/",
     "https://www.enmoretheatre.com.au/event/bronwyn-kuss-little-digs/",
     "https://www.enmoretheatre.com.au/event/buena-vista-all-stars/",
+    "https://www.enmoretheatre.com.au/event/caamp/",
     "https://www.enmoretheatre.com.au/event/carlo-ritchie-no-icebergs-round-here-mate/",
     "https://www.enmoretheatre.com.au/event/che-durena/",
     "https://www.enmoretheatre.com.au/event/claire-hooper-my-enemies/",
@@ -2583,6 +2604,7 @@
     "https://www.enmoretheatre.com.au/event/nia-archives-2/",
     "https://www.enmoretheatre.com.au/event/nick-white-soft/",
     "https://www.enmoretheatre.com.au/event/nina-oyama-spf/",
+    "https://www.enmoretheatre.com.au/event/nish-kumar-angry-humour-from-a-really-nice-guy-2/",
     "https://www.enmoretheatre.com.au/event/northlane-2/",
     "https://www.enmoretheatre.com.au/event/old-mervs-3/",
     "https://www.enmoretheatre.com.au/event/on-cinema-live/",
@@ -2745,5 +2767,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-08"
+  "last_real_run_date": "2026-12-09"
 }
