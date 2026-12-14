@@ -601,6 +601,12 @@
         "https://www.metrotheatre.com.au/event/jarahn-young-davie-more/"
       ]
     },
+    "jarlath regan": {
+      "last_alerted": "2026-12-14",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/jarlath-regan/"
+      ]
+    },
     "jason cheny enmore theatre": {
       "last_alerted": "2026-11-04",
       "urls": [
@@ -743,6 +749,12 @@
       "last_alerted": "2026-08-29",
       "urls": [
         "https://afterpayarena.com.au/event/lookout-2027"
+      ]
+    },
+    "lowertown": {
+      "last_alerted": "2026-12-14",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/lowertown/"
       ]
     },
     "luka uli": {
@@ -960,6 +972,12 @@
       "last_alerted": "2026-10-02",
       "urls": [
         "https://www.enmoretheatre.com.au/event/on-cinema-live/"
+      ]
+    },
+    "on company time": {
+      "last_alerted": "2026-12-14",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/on-company-time/"
       ]
     },
     "oskar med k": {
@@ -2664,6 +2682,7 @@
     "https://www.enmoretheatre.com.au/event/holly-humberstone-2/",
     "https://www.enmoretheatre.com.au/event/isaiah-rashad/",
     "https://www.enmoretheatre.com.au/event/jagan-krishnan-2/",
+    "https://www.enmoretheatre.com.au/event/jarlath-regan/",
     "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
     "https://www.enmoretheatre.com.au/event/jimeoin/",
     "https://www.enmoretheatre.com.au/event/john-achkar-2/",
@@ -2804,6 +2823,7 @@
     "https://www.metrotheatre.com.au/event/kukaramakara/",
     "https://www.metrotheatre.com.au/event/la-roux/",
     "https://www.metrotheatre.com.au/event/liberti-concert/",
+    "https://www.metrotheatre.com.au/event/lowertown/",
     "https://www.metrotheatre.com.au/event/mass-of-the-fermenting-dregs-crowbar-upgrade/",
     "https://www.metrotheatre.com.au/event/medium-build/",
     "https://www.metrotheatre.com.au/event/memphis-lk/",
@@ -2824,6 +2844,7 @@
     "https://www.metrotheatre.com.au/event/not-one-dollar-short/",
     "https://www.metrotheatre.com.au/event/odette/",
     "https://www.metrotheatre.com.au/event/ogre-you-asshole/",
+    "https://www.metrotheatre.com.au/event/on-company-time/",
     "https://www.metrotheatre.com.au/event/patrick-watson/",
     "https://www.metrotheatre.com.au/event/periphery/",
     "https://www.metrotheatre.com.au/event/pond/",
@@ -2860,5 +2881,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-13"
+  "last_real_run_date": "2026-12-14"
 }
