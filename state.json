@@ -589,6 +589,12 @@
         "https://www.enmoretheatre.com.au/event/isaiah-rashad/"
       ]
     },
+    "ismo": {
+      "last_alerted": "2026-12-17",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/ismo/"
+      ]
+    },
     "jagan krishnan": {
       "last_alerted": "2026-11-13",
       "urls": [
@@ -2713,6 +2719,7 @@
     "https://www.enmoretheatre.com.au/event/hindley-street-country-club-5/",
     "https://www.enmoretheatre.com.au/event/holly-humberstone-2/",
     "https://www.enmoretheatre.com.au/event/isaiah-rashad/",
+    "https://www.enmoretheatre.com.au/event/ismo/",
     "https://www.enmoretheatre.com.au/event/jagan-krishnan-2/",
     "https://www.enmoretheatre.com.au/event/jarlath-regan/",
     "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
@@ -2917,5 +2924,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-17"
+  "last_real_run_date": "2026-12-18"
 }
