@@ -625,6 +625,12 @@
         "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/"
       ]
     },
+    "jess fuchs feral": {
+      "last_alerted": "2026-12-18",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/"
+      ]
+    },
     "jimeoin ballyhoo": {
       "last_alerted": "2026-10-14",
       "urls": [
@@ -1417,6 +1423,12 @@
       "last_alerted": "2026-11-27",
       "urls": [
         "https://www.metrotheatre.com.au/event/tilly-fenton-all-ages/"
+      ]
+    },
+    "tiny tim s adventures": {
+      "last_alerted": "2026-12-18",
+      "urls": [
+        "https://www.enmoretheatre.com.au/event/tiny-tims-adventures-2/"
       ]
     },
     "tom allen totally": {
@@ -2723,6 +2735,7 @@
     "https://www.enmoretheatre.com.au/event/jagan-krishnan-2/",
     "https://www.enmoretheatre.com.au/event/jarlath-regan/",
     "https://www.enmoretheatre.com.au/event/jason-cheny-enmore-theatre/",
+    "https://www.enmoretheatre.com.au/event/jess-fuchs-feral/",
     "https://www.enmoretheatre.com.au/event/jimeoin/",
     "https://www.enmoretheatre.com.au/event/john-achkar-2/",
     "https://www.enmoretheatre.com.au/event/jonah-marais/",
@@ -2794,6 +2807,7 @@
     "https://www.enmoretheatre.com.au/event/the-mary-wallopers-2/",
     "https://www.enmoretheatre.com.au/event/the-psychology-of-cults/",
     "https://www.enmoretheatre.com.au/event/thomas-anders/",
+    "https://www.enmoretheatre.com.au/event/tiny-tims-adventures-2/",
     "https://www.enmoretheatre.com.au/event/tom-allen-totally-2/",
     "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
     "https://www.enmoretheatre.com.au/event/tom-gleeson/",
@@ -2924,5 +2938,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-18"
+  "last_real_run_date": "2026-12-19"
 }
