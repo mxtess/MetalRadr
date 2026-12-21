@@ -820,7 +820,8 @@
     "mc hammersmith": {
       "last_alerted": "2026-12-16",
       "urls": [
-        "https://www.enmoretheatre.com.au/event/mc-hammersmith-2/"
+        "https://www.enmoretheatre.com.au/event/mc-hammersmith-2/",
+        "https://www.enmoretheatre.com.au/event/mchammersmith/"
       ]
     },
     "medium build": {
@@ -1080,6 +1081,12 @@
       "last_alerted": "2026-10-01",
       "urls": [
         "https://www.metrotheatre.com.au/event/portugal-the-man-us/"
+      ]
+    },
+    "prateek kuhad": {
+      "last_alerted": "2026-12-21",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/prateek-kuhad-2/"
       ]
     },
     "propagandhi": {
@@ -1428,7 +1435,8 @@
     "tiny tim s adventures": {
       "last_alerted": "2026-12-18",
       "urls": [
-        "https://www.enmoretheatre.com.au/event/tiny-tims-adventures-2/"
+        "https://www.enmoretheatre.com.au/event/tiny-tims-adventures-2/",
+        "https://www.enmoretheatre.com.au/event/tinytims-adventures/"
       ]
     },
     "tom allen totally": {
@@ -2649,6 +2657,7 @@
     "https://www.destroyalllines.com/tours/st-paul",
     "https://www.destroyalllines.com/tours/stand-atlantic-2026",
     "https://www.destroyalllines.com/tours/survive-said-the-prophet-2027",
+    "https://www.destroyalllines.com/tours/terror",
     "https://www.destroyalllines.com/tours/the-butterfly-effect",
     "https://www.destroyalllines.com/tours/the-cribs",
     "https://www.destroyalllines.com/tours/the-early-november-hellogoodbye",
@@ -2757,6 +2766,7 @@
     "https://www.enmoretheatre.com.au/event/marilyn-manson/",
     "https://www.enmoretheatre.com.au/event/masoom-rajwani/",
     "https://www.enmoretheatre.com.au/event/mc-hammersmith-2/",
+    "https://www.enmoretheatre.com.au/event/mchammersmith/",
     "https://www.enmoretheatre.com.au/event/michelle-buteau/",
     "https://www.enmoretheatre.com.au/event/miss-pole-dance-australia-2026/",
     "https://www.enmoretheatre.com.au/event/nazeem-hussain-i-am-being-calm-the-enmore-theatre/",
@@ -2808,6 +2818,7 @@
     "https://www.enmoretheatre.com.au/event/the-psychology-of-cults/",
     "https://www.enmoretheatre.com.au/event/thomas-anders/",
     "https://www.enmoretheatre.com.au/event/tiny-tims-adventures-2/",
+    "https://www.enmoretheatre.com.au/event/tinytims-adventures/",
     "https://www.enmoretheatre.com.au/event/tom-allen-totally-2/",
     "https://www.enmoretheatre.com.au/event/tom-burton-vulgar-antiquity/",
     "https://www.enmoretheatre.com.au/event/tom-gleeson/",
@@ -2906,6 +2917,7 @@
     "https://www.metrotheatre.com.au/event/periphery/",
     "https://www.metrotheatre.com.au/event/pond/",
     "https://www.metrotheatre.com.au/event/portugal-the-man-us/",
+    "https://www.metrotheatre.com.au/event/prateek-kuhad-2/",
     "https://www.metrotheatre.com.au/event/propagandhi/",
     "https://www.metrotheatre.com.au/event/pun/",
     "https://www.metrotheatre.com.au/event/ra-ra-viper/",
@@ -2938,5 +2950,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-21"
+  "last_real_run_date": "2026-12-22"
 }
