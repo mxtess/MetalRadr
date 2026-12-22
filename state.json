@@ -793,6 +793,12 @@
         "https://afterpayarena.com.au/event/macklemore"
       ]
     },
+    "maiyarap": {
+      "last_alerted": "2026-12-22",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/maiyarap/"
+      ]
+    },
     "marcus miller": {
       "last_alerted": "2026-08-12",
       "urls": [
@@ -888,6 +894,12 @@
       "last_alerted": "2026-08-11",
       "urls": [
         "https://www.metrotheatre.com.au/event/metro-aaa-x-axekick/"
+      ]
+    },
+    "mi sex": {
+      "last_alerted": "2026-12-22",
+      "urls": [
+        "https://www.metrotheatre.com.au/event/mi-sex/"
       ]
     },
     "michelle buteau": {
@@ -2892,6 +2904,7 @@
     "https://www.metrotheatre.com.au/event/la-roux/",
     "https://www.metrotheatre.com.au/event/liberti-concert/",
     "https://www.metrotheatre.com.au/event/lowertown/",
+    "https://www.metrotheatre.com.au/event/maiyarap/",
     "https://www.metrotheatre.com.au/event/mass-of-the-fermenting-dregs-crowbar-upgrade/",
     "https://www.metrotheatre.com.au/event/medium-build/",
     "https://www.metrotheatre.com.au/event/memphis-lk/",
@@ -2904,6 +2917,7 @@
     "https://www.metrotheatre.com.au/event/metro-a-i-r-x-friends-of-friends-lara-buchanan-tilly-fenton-the-favourite/",
     "https://www.metrotheatre.com.au/event/metro-a-i-r-x-friends-of-friends-san-cisco-djs-sesame-girl-jade-yee-smith/",
     "https://www.metrotheatre.com.au/event/metro-aaa-x-axekick/",
+    "https://www.metrotheatre.com.au/event/mi-sex/",
     "https://www.metrotheatre.com.au/event/moju-sings-bill-withers/",
     "https://www.metrotheatre.com.au/event/n-sidr-2/",
     "https://www.metrotheatre.com.au/event/naethan-apollo/",
@@ -2950,5 +2964,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-22"
+  "last_real_run_date": "2026-12-23"
 }
