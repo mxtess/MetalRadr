@@ -68,14 +68,27 @@ def slug_to_title(href: str) -> str:
 
 
 def nearest_heading_text(link_tag, event_link_pattern: str) -> str | None:
-    """Look for a heading (h1-h4) inside the link's own event-card container.
+    """Look for a heading inside the link itself, then in its event-card container.
 
-    Walks up from the link only while the ancestor still represents a single
+    A heading (h1-h6) nested inside the link wins outright: it can only
+    belong to this event. Destroy All Lines' Webflow cards need this,
+    since each card holds three links to the same tour (an image link
+    carrying hidden "touring now / presale on now / sold out" badges, a
+    text link wrapping the artist's <h5>, and an INFO button), so the
+    container walk below stops at the first parent and never sees it.
+
+    Otherwise walks up from the link only while the ancestor still represents a single
     event, i.e. contains just this one event link. Once an ancestor contains
     more than one link matching event_link_pattern, we've escaped into the
     shared listing wrapper — any heading found there could belong to a
     different card, so stop before that point instead of returning it.
     """
+    own_heading = link_tag.find(["h1", "h2", "h3", "h4", "h5", "h6"])
+    if own_heading:
+        text = own_heading.get_text(strip=True)
+        if text:
+            return text
+
     parent = link_tag.parent
     depth = 0
     while parent is not None and depth < 4:

@@ -215,16 +215,17 @@ GitHub API, or just calendar-remind yourself every ~45 days.
   `scrape_listing_page()` checks every occurrence of that href for a
   heading or non-empty link text before falling back to a slug-derived
   title, rather than giving up after the first (often empty) match.
-- **Destroy All Lines title extraction**: currently pulls junk text
-  (something like "touring nowpresale on nowsold out") instead of the
-  actual artist name for every event on this source — a pre-existing
-  bug, not something introduced by genre matching. Since the
-  MusicBrainz lookup (and the title-keyword check before it) both key
-  off `event["title"]`, neither can work correctly for this source
-  until that extraction is fixed separately. In practice this means
-  one wasted MusicBrainz query for that junk string (cached after the
-  first, since it's identical across all Destroy All Lines events),
-  and zero real genre matches from this source until it's fixed.
+- **Destroy All Lines title extraction** (fixed): each Webflow tour
+  card holds three links to the same tour (an image link carrying
+  hidden "touring now / presale on now / sold out" badges, a text link
+  wrapping the artist's `<h5>`, and an INFO button). The container walk
+  in `nearest_heading_text()` stopped at the first parent because it saw
+  more than one matching link, so the scraper fell back to the image
+  link's badge text ("touring nowpresale on nowsold out") for every
+  show. `nearest_heading_text()` now checks for a heading inside the
+  link itself first, which picks up the artist name. Tours already in
+  `known_urls` from before the fix stay "seen" and won't alert unless
+  their URLs are removed from `state.json`.
 - **Afterpay Arena** (rebranded from Qudos Bank Arena —
   `qudosbankarena.com.au` now 301-redirects to `afterpayarena.com.au`):
   this page mixes concerts with sports and family shows, so
