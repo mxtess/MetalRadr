@@ -1561,6 +1561,11 @@
     }
   },
   "artist_genre_cache": {
+    "156/silence": [
+      "metalcore",
+      "post-hardcore",
+      "mathcore"
+    ],
     "5 seconds of summer": [
       "pop",
       "power pop",
@@ -1569,6 +1574,30 @@
       "boy band",
       "teen pop",
       "2010s"
+    ],
+    "abc": [
+      "synthpop",
+      "pop",
+      "new wave",
+      "1980s",
+      "dance-pop",
+      "new romantic",
+      "classic pop and rock",
+      "sophisti-pop",
+      "new pop"
+    ],
+    "against the current": [
+      "rock",
+      "electronic",
+      "pop",
+      "alternative rock",
+      "acoustic",
+      "synth-pop",
+      "dance-pop",
+      "pop rock",
+      "pop punk",
+      "2010s",
+      "2020s"
     ],
     "albatross \u201cibtidaa\u201d": [],
     "albatross \u201cibtidaa\u201d | 18+": [],
@@ -1579,6 +1608,13 @@
     ],
     "anastasia": [],
     "anastasia | all ages": [],
+    "as december falls": [
+      "rock",
+      "emo",
+      "pop rock",
+      "pop punk",
+      "adf"
+    ],
     "avenged sevenfold": [
       "heavy metal",
       "progressive metal",
@@ -1597,6 +1633,15 @@
       "united states",
       "melodic metalcore",
       "anthemic"
+    ],
+    "baby lasagna": [
+      "rock",
+      "metal",
+      "metalcore",
+      "singer-songwriter",
+      "pop punk",
+      "croatia",
+      "eurovision 2024 artists"
     ],
     "babymonster": [
       "k-pop",
@@ -1625,6 +1670,14 @@
       "contemporary singer/songwriter",
       "2020s",
       "gen z"
+    ],
+    "bess atwell": [
+      "pop rock",
+      "indie rock",
+      "indie folk",
+      "folk",
+      "singer-songwriter",
+      "folk rock"
     ],
     "bikes & bulls": [
       "alternative rock",
@@ -1686,6 +1739,57 @@
       "trap",
       "trap soul"
     ],
+    "cake": [
+      "rock",
+      "alternative rock",
+      "american",
+      "indie rock",
+      "funk rock",
+      "alt-country",
+      "college rock",
+      "pop rock",
+      "rock and indie",
+      "lo-fi indie",
+      "hip hop",
+      "chillwave",
+      "boom bap",
+      "instrumental hip hop",
+      "instrumental",
+      "lo-fi",
+      "lo-fi hip hop",
+      "downtempo"
+    ],
+    "cancer bats": [
+      "rock and indie",
+      "southern rock",
+      "hardcore punk"
+    ],
+    "candace bushnell": [
+      "has german audiobooks"
+    ],
+    "carpenter brut": [
+      "electronic",
+      "dark wave",
+      "electro",
+      "french touch",
+      "horror",
+      "80's",
+      "synthwave",
+      "darksynth"
+    ],
+    "casey": [
+      "rap",
+      "hip-hop",
+      "hip hop",
+      "conscious hip hop",
+      "political hip hop",
+      "hardcore hip hop",
+      "punk",
+      "emo",
+      "hardcore punk",
+      "melodic hardcore",
+      "alternative hardcore"
+    ],
     "charlie puth": [
       "pop",
       "funk",
@@ -1698,6 +1802,19 @@
       "contemporary r&b",
       "soft pop",
       "social media pop"
+    ],
+    "citizen": [
+      "rock",
+      "alternative rock",
+      "punk",
+      "grunge",
+      "indie rock",
+      "emo",
+      "pop rock",
+      "pop punk",
+      "post-hardcore",
+      "slowcore",
+      "hardstyle"
     ],
     "cloudy": [
       "ambient",
@@ -1726,6 +1843,31 @@
       "instrumental",
       "space"
     ],
+    "converge": [
+      "rock",
+      "hardcore",
+      "heavy metal",
+      "punk",
+      "metal",
+      "metalcore",
+      "experimental",
+      "hardcore punk",
+      "alternative metal",
+      "post-hardcore",
+      "math",
+      "massachusetts",
+      "mathcore",
+      "rock and indie",
+      "noisecore",
+      "chaotic hardcore",
+      "atmospheric sludge metal"
+    ],
+    "countess luann": [],
+    "dadi freyr": [
+      "synth-pop",
+      "funktronica",
+      "electropop"
+    ],
     "daniel caesar": [
       "toronto",
       "r&b",
@@ -1734,6 +1876,23 @@
       "alternative r&b",
       "daniel",
       "caesar"
+    ],
+    "dayseeker": [
+      "metal",
+      "metalcore",
+      "post-hardcore",
+      "post-metalcore"
+    ],
+    "del amitri": [
+      "rock",
+      "pop",
+      "alternative rock",
+      "scottish",
+      "british",
+      "uk",
+      "folk rock",
+      "pop rock",
+      "classic pop and rock"
     ],
     "dior\u5927\u7a4e | 18+": [],
     "disturbed": [
@@ -1782,6 +1941,17 @@
       "bay area rap",
       "2008 universal fire victim",
       "left-field rap"
+    ],
+    "drain": [
+      "thrash metal",
+      "metal",
+      "metalcore",
+      "hardcore punk",
+      "crossover thrash",
+      "thrashcore",
+      "agro",
+      "visual kei",
+      "soft visual"
     ],
     "drama": [
       "electronic",
@@ -1862,6 +2032,17 @@
       "hip hop",
       "chillwave"
     ],
+    "free throw": [
+      "emo",
+      "pop punk",
+      "midwest emo"
+    ],
+    "future static": [
+      "alternative rock",
+      "metalcore",
+      "alternative metal",
+      "melodic metalcore"
+    ],
     "gabriel iglesias": [
       "comedy",
       "comic",
@@ -1871,6 +2052,7 @@
     "gavin adcock": [
       "country"
     ],
+    "gettaround 2027": [],
     "gracie abrams": [
       "pop",
       "singer-songwriter",
@@ -1926,6 +2108,13 @@
       "noise rock",
       "electronic rock"
     ],
+    "heilung": [
+      "neofolk",
+      "neo-pagan folk",
+      "nordic folk music",
+      "dark folk",
+      "pagan folk"
+    ],
     "hilary duff": [
       "pop",
       "female vocals",
@@ -1964,6 +2153,17 @@
       "afro house",
       "amapiano"
     ],
+    "joe jackson": [
+      "pop",
+      "jazz",
+      "punk",
+      "new wave",
+      "piano rock",
+      "jazz pop",
+      "classic pop and rock",
+      "sophisti-pop",
+      "2008 universal fire victim"
+    ],
     "joji": [
       "ballad",
       "trip hop",
@@ -1987,6 +2187,21 @@
     ],
     "karan aujla": [
       "karanaujal"
+    ],
+    "kasabian": [
+      "rock",
+      "alternative rock",
+      "british",
+      "indie rock",
+      "indie",
+      "alternative",
+      "neo-psychedelia",
+      "alternative dance",
+      "dance-punk",
+      "indietronica",
+      "new rave",
+      "rock and indie",
+      "post-baggy"
     ],
     "katseye": [
       "electronic",
@@ -2015,6 +2230,26 @@
       "dark techno",
       "techno"
     ],
+    "knocked loose": [
+      "hardcore",
+      "metalcore",
+      "hardcore punk",
+      "beatdown",
+      "beatdown hardcore"
+    ],
+    "knox": [
+      "rock",
+      "pop rock",
+      "punk",
+      "metal",
+      "groove metal"
+    ],
+    "l7": [
+      "punk",
+      "grunge",
+      "rock and indie",
+      "visual kei"
+    ],
     "laufey": [
       "pop",
       "jazz",
@@ -2026,6 +2261,21 @@
       "2020s",
       "gen z"
     ],
+    "level 42": [
+      "rock",
+      "pop",
+      "jazz",
+      "british",
+      "new wave",
+      "funk",
+      "jazz fusion",
+      "jazz-funk fusion",
+      "jazz-funk",
+      "classic pop and rock",
+      "sophisti-pop",
+      "dance-rock",
+      "britfunk"
+    ],
     "lookout 2027": [
       "alternative rock",
       "canadian",
@@ -2033,7 +2283,20 @@
       "pop rock",
       "progressive pop"
     ],
+    "loudon wainwright iii": [
+      "rock",
+      "folk",
+      "blues",
+      "singer-songwriter",
+      "comedy",
+      "contemporary folk",
+      "country folk",
+      "easy listening soundtracks and musicals"
+    ],
     "louis tomlinson": [],
+    "lucidity 2027": [
+      "melodic death metal"
+    ],
     "massive attack": [
       "trip-hop",
       "rock",
@@ -2073,6 +2336,17 @@
       "pop punk"
     ],
     "mico | all ages": [],
+    "midlake": [
+      "rock",
+      "progressive rock",
+      "american",
+      "indie rock",
+      "folk rock",
+      "psychedelic",
+      "indie folk",
+      "classic pop and rock",
+      "vyrzukhisuc-artiest"
+    ],
     "monster truck mania live!": [
       "rock",
       "stoner rock",
@@ -2080,7 +2354,23 @@
       "hard rock",
       "blues rock"
     ],
+    "movements": [
+      "alternative rock",
+      "pop punk",
+      "post-hardcore",
+      "melodic rock",
+      "rock",
+      "emo"
+    ],
+    "naethan apollo": [],
     "netball world cup": [],
+    "new found glory & alkaline trio": [
+      "rock",
+      "punk",
+      "pop punk",
+      "emo pop",
+      "easycore"
+    ],
     "niall horan": [
       "pop",
       "lflores077@gmail.com"
@@ -2104,6 +2394,27 @@
       "pop",
       "folk",
       "folk pop"
+    ],
+    "oathbreaker": [
+      "post-hardcore",
+      "hardcore punk",
+      "neocrust",
+      "atmospheric sludge metal",
+      "blackgaze",
+      "alternative",
+      "hardcore",
+      "black metal",
+      "rock",
+      "punk",
+      "metal",
+      "screamo",
+      "society",
+      "despair",
+      "introspection",
+      "loneliness",
+      "post-metal",
+      "crust punk",
+      "metalcore"
     ],
     "odd mob": [
       "electronic",
@@ -2139,6 +2450,15 @@
       "house",
       "alternative dance",
       "electro house"
+    ],
+    "periphery": [
+      "progressive metal",
+      "metalcore",
+      "alternative metal",
+      "technical metal",
+      "djent",
+      "math metal",
+      "progressive metalcore"
     ],
     "pitbull": [
       "dance",
@@ -2263,6 +2583,15 @@
       "vyrzukhisuc-artiest"
     ],
     "rebecca campbell - full day workshop | 16+": [],
+    "red leather": [],
+    "reliqa": [
+      "progressive metal",
+      "metalcore",
+      "nu metal",
+      "alternative metal",
+      "australia",
+      "alt metal"
+    ],
     "robyn": [
       "trance",
       "pop",
@@ -2290,7 +2619,48 @@
       "contemporary r&b",
       "left-field pop"
     ],
+    "rodrigo y gabriela": [
+      "folk rock",
+      "flamenco",
+      "world",
+      "acoustic rock",
+      "jazz fusion",
+      "latin",
+      "nuevo flamenco",
+      "hispanic american music"
+    ],
+    "ronan keating": [
+      "pop",
+      "irish",
+      "ballad",
+      "soft rock",
+      "europop",
+      "pop and chart"
+    ],
+    "sace6": [
+      "electronic",
+      "shoegaze",
+      "metal",
+      "alternative metal",
+      "djent"
+    ],
     "schools spectacular": [],
+    "sevendust": [
+      "heavy metal",
+      "hard rock",
+      "nu metal",
+      "alternative metal"
+    ],
+    "silent planet": [
+      "post-rock",
+      "metal",
+      "metalcore",
+      "post-hardcore",
+      "christian metalcore",
+      "djent",
+      "melodic metalcore",
+      "progressive metalcore"
+    ],
     "simple minds": [
       "rock",
       "electronic",
@@ -2317,6 +2687,36 @@
       "new pop",
       "big music"
     ],
+    "sleep theory": [
+      "rock",
+      "hard rock",
+      "nu metal",
+      "alternative metal"
+    ],
+    "sleeping with sirens": [
+      "rock",
+      "pop",
+      "alternative rock",
+      "metalcore",
+      "experimental",
+      "hard rock",
+      "emo",
+      "acoustic",
+      "screamo",
+      "pop rock",
+      "pop punk",
+      "post-hardcore",
+      "emo-pop",
+      "emo pop",
+      "emocore",
+      "alternative/indie rock",
+      "pop screamo"
+    ],
+    "slowly slowly": [],
+    "soja": [
+      "dub",
+      "reggae"
+    ],
     "sombr": [
       "indie pop",
       "pop rock",
@@ -2337,8 +2737,61 @@
       "funk metal",
       "glam metal"
     ],
+    "soul asylum + ugly kid joe": [
+      "alternative rock",
+      "grunge",
+      "hard rock",
+      "acoustic rock",
+      "alternative metal",
+      "funk metal",
+      "glam metal"
+    ],
+    "sound collective": [],
+    "squeeze": [
+      "rock",
+      "pop",
+      "70s",
+      "80s",
+      "90s",
+      "british",
+      "new wave",
+      "uk",
+      "english",
+      "00s",
+      "classic pop and rock",
+      "male vocalists",
+      "10s",
+      "2008 universal fire victim",
+      "iswcs pending"
+    ],
+    "st. paul & the broken bones": [
+      "soul",
+      "southern soul"
+    ],
+    "story of the year + silverstein": [
+      "rock",
+      "alternative rock",
+      "punk rock",
+      "emo",
+      "screamo",
+      "post-grunge",
+      "pop punk",
+      "post-hardcore",
+      "alternative hardcore",
+      "emo pop",
+      "emocore",
+      "emo punk"
+    ],
     "subversion 21": [],
     "sunset bros present: dimension | 18+": [],
+    "survive said the prophet": [
+      "rock",
+      "emo",
+      "j-rock",
+      "melodic hardcore",
+      "post-hardcore",
+      "asian rock"
+    ],
     "sydney contender charity fight night": [],
     "sydney kings 26/27 season": [
       "electronic",
@@ -2365,8 +2818,51 @@
       "rumba flamenca",
       "gypsy music"
     ],
+    "terror": [
+      "hardcore",
+      "punk",
+      "metalcore",
+      "american",
+      "hardcore punk",
+      "rebellion",
+      "beatdown hardcore",
+      "anger",
+      "angst",
+      "street life",
+      "tough guy hardcore",
+      "thrash metal/crossover",
+      "thrash metal"
+    ],
+    "the early november & hellogoodbye": [
+      "emo"
+    ],
     "the gilsons": [],
     "the gilsons | 18+": [],
+    "the human league": [
+      "electronic",
+      "synthpop",
+      "pop",
+      "british",
+      "new wave",
+      "uk",
+      "synth-pop",
+      "new romantic",
+      "english",
+      "england",
+      "sheffield",
+      "rock and indie",
+      "minimal synth",
+      "synthie/electro-pop"
+    ],
+    "the longest johns": [
+      "folk",
+      "english",
+      "shanties",
+      "sea shanty"
+    ],
+    "the lottery winners": [
+      "indie"
+    ],
     "the script": [
       "rock",
       "soft rock",
@@ -2380,8 +2876,86 @@
       "christmas music",
       "children's music"
     ],
+    "thornhill": [
+      "progressive metal",
+      "metalcore",
+      "australian",
+      "alternative metal",
+      "progressive metalcore"
+    ],
+    "thrown": [
+      "hardcore",
+      "metalcore",
+      "nu metal",
+      "beatdown hardcore",
+      "folk metal",
+      "psych doom",
+      "traditional doom metal",
+      "metal",
+      "heavy metal"
+    ],
+    "tonight alive": [
+      "alternative rock",
+      "pop rock",
+      "pop punk"
+    ],
     "touring nowpresale on nowsold out": [],
+    "train": [
+      "rock",
+      "pop",
+      "alternative rock",
+      "alternative",
+      "pop rock",
+      "piano rock",
+      "classic pop and rock",
+      "music for soccer moms",
+      "psychedelic rock"
+    ],
+    "ub40": [
+      "pop",
+      "british",
+      "uk",
+      "reggae",
+      "dub",
+      "roots reggae",
+      "english",
+      "birmingham",
+      "classic pop and rock",
+      "soul and reggae",
+      "reggae-pop",
+      "pop reggae"
+    ],
     "ufc fight night": [],
+    "uncle lazer": [
+      "electronic",
+      "downtempo",
+      "dance",
+      "electro",
+      "reggae",
+      "dub",
+      "electropop",
+      "dance-pop",
+      "pop rap",
+      "dancehall",
+      "edm",
+      "ragga",
+      "art pop",
+      "pop reggae",
+      "moombahton",
+      "moombahcore",
+      "trap",
+      "jungle terror"
+    ],
+    "waterparks": [
+      "pop rock",
+      "emo pop",
+      "neon pop punk",
+      "pop punk",
+      "alternative rock",
+      "pop",
+      "electropop",
+      "alternative pop"
+    ],
     "weezer": [
       "rock",
       "pop",
@@ -2421,6 +2995,9 @@
       "adult contemporary",
       "boy band",
       "pop and chart"
+    ],
+    "wind walkers": [
+      "metalcore"
     ],
     "xg": [
       "pop",
@@ -2964,5 +3541,5 @@
     "https://www.metrotheatre.com.au/event/westside-cowboy/",
     "https://www.metrotheatre.com.au/event/winterbourne-2/"
   ],
-  "last_real_run_date": "2026-12-25"
+  "last_real_run_date": "2026-12-26"
 }
